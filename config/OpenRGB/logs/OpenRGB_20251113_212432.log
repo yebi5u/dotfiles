@@ -1,0 +1,56 @@
+    OpenRGB v0.9
+    Commit: b5f46e3f1de03595656c682fc2f068b66e735e63 from 2023-07-09 22:51:47 -0500
+    Launched: 20251113_212432
+====================================================================================================
+
+2     |Info:    Found file: maux.orp attempting to validate header
+4     |Info:    Valid v4 profile found for maux
+4     |Info:    Found file: blackout.orp attempting to validate header
+5     |Info:    Valid v4 profile found for blackout
+5     |Info:    Found file: default.orp attempting to validate header
+6     |Info:    Valid v4 profile found for default
+1017  |Info:    ------------------------------------------------------
+1017  |Info:    |               Start device detection               |
+1017  |Info:    ------------------------------------------------------
+1017  |Info:    Initializing HID interfaces: Success
+1038  |Info:    ------------------------------------------------------
+1038  |Info:    |             Detecting I2C interfaces               |
+1038  |Info:    ------------------------------------------------------
+1039  |Info:    Registering I2C interface: /dev/i2c-3 Device 10DE:2484 Subsystem: 1462:3908
+1039  |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+1041  |Info:    Registering I2C interface: /dev/i2c-10 Device 0000:0000 Subsystem: 0000:0000
+1043  |Info:    Registering I2C interface: /dev/i2c-1 Device 10DE:2484 Subsystem: 1462:3908
+1043  |Info:    Registering I2C interface: /dev/i2c-8 Device 1002:164E Subsystem: 1043:8877
+1044  |Info:    Registering I2C interface: /dev/i2c-6 Device 1022:790B Subsystem: 1043:8877
+1045  |Info:    Registering I2C interface: /dev/i2c-4 Device 10DE:2484 Subsystem: 1462:3908
+1046  |Info:    Registering I2C interface: /dev/i2c-2 Device 10DE:2484 Subsystem: 1462:3908
+1046  |Info:    Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+1046  |Info:    Registering I2C interface: /dev/i2c-9 Device 1002:164E Subsystem: 1043:8877
+1046  |Info:    Registering I2C interface: /dev/i2c-7 Device 1022:790B Subsystem: 1043:8877
+1047  |Info:    Registering I2C interface: /dev/i2c-5 Device 1022:790B Subsystem: 1043:8877
+1047  |Info:    ------------------------------------------------------
+1047  |Info:    |               Detecting I2C devices                |
+1047  |Info:    ------------------------------------------------------
+1483  |Info:    [Corsair Dominator Platinum] Registering RGB controller
+1507  |Info:    [Corsair Dominator Platinum] Registering RGB controller
+2102  |Info:    ------------------------------------------------------
+2102  |Info:    |               Detecting I2C PCI devices            |
+2102  |Info:    ------------------------------------------------------
+2102  |Info:    ------------------------------------------------------
+2102  |Info:    |               Detecting HID devices                |
+2102  |Info:    ------------------------------------------------------
+2129  |Info:    [ASUS PRIME B650-PLUS] Registering RGB controller
+2131  |Info:    [Logitech G915 Wireless RGB Mechanical Gaming Keyboard] Registering RGB controller
+2131  |Info:    ------------------------------------------------------
+2131  |Info:    |            Detecting libusb HID devices            |
+2131  |Info:    ------------------------------------------------------
+2225  |Info:    ------------------------------------------------------
+2225  |Info:    |              Detecting other devices               |
+2225  |Info:    ------------------------------------------------------
+2236  |Info:    ------------------------------------------------------
+2236  |Info:    |                Detection completed                 |
+2236  |Info:    ------------------------------------------------------
+2238  |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x19
+2238  |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x1B
+2238  |Info:    Profile loading: Succeeded for ASUS PRIME B650-PLUS @ HID: /dev/hidraw7
+2238  |Info:    Profile loading: Succeeded for Logitech G915 Wireless RGB Mechanical Gaming Keyboard @ 

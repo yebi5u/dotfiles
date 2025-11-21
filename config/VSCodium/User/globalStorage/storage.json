@@ -1,0 +1,152 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "021643e3f9e0db0147b259dffec39def54387d34cb46c1b67b9e6f35545fee6b",
+    "telemetry.devDeviceId": "1005093b-1756-47c9-9c44-70a36ee53b25",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/maux/.local/share/Steam/steamapps/common/BeamNG.drive"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1763753628363"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/maux/.local/share/Steam/steamapps/common/RimWorld": "__default__profile__",
+            "file:///windows/windows_data/SteamLibrary/steamapps": "__default__profile__",
+            "file:///home/maux/Gamez/Duck%20Detective%20-%20The%20Secret%20Salami%20%5BFitGirl%20Repack%5D": "__default__profile__",
+            "file:///home/maux/Gamez/Dave": "__default__profile__",
+            "file:///home/maux": "__default__profile__",
+            "file:///home/maux/.local/share/dolphin-emu/Load/GraphicMods": "__default__profile__",
+            "file:///home/maux/.local/share/Steam/steamapps/common/BeamNG.drive": "__default__profile__",
+            "file:///home/maux/.local/share/Steam/steamapps": "__default__profile__",
+            "file:///HDD/Video/Movies/John%20Wick%20Chapter%201-4%202014-2023%201080p%20BluRay%20HEVC%20x265%205.1%20BONE": "__default__profile__",
+            "file:///home/maux/Downloads/Indiana%20Jones%20and%20the%20Raiders%20of%20the%20Lost%20Ark%20%281981%29%20%5B1080p%5D": "__default__profile__",
+            "file:///home/maux/.local/share/Steam/steamapps/common/Hollow%20Knight%20Silksong": "__default__profile__",
+            "file:///home/maux/.zen/9x01qqsi.Default%20%28release%29": "__default__profile__",
+            "file:///home/maux/.zen/915ndrcj.Default%20Profile": "__default__profile__",
+            "file:///home/maux/Downloads/Its.Always.Sunny.in.Philadelphia.S15.COMPLETE.720p.AMZN.WEBRip.x264-GalaxyTV%5BTGx%5D": "__default__profile__",
+            "file:///home/maux/.local/share/Steam/steamapps/common/Schedule%20I": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1763753628363": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/maux/.config/VSCodium/Backups/1763753628363",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 1720,
+                "height": 1384
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#241b31",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "rgba(209, 240, 238, 0.6)",
+            "background": "#241b31",
+            "editorBackground": "#241b31",
+            "titleBarBackground": "#241b31",
+            "titleBarBorder": "#241b31",
+            "activityBarBackground": "#241b31",
+            "activityBarBorder": "#241b31",
+            "sideBarBackground": "#241b31",
+            "sideBarBorder": "#241b31",
+            "statusBarBackground": "#241b31",
+            "statusBarBorder": "#241b31",
+            "statusBarNoFolderBackground": "#2b203b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 200,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "2b9ad3bbe2cdd83db2a34dbb2ee79aa0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "75eace93c86574a1325ef40ca7b4f365": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "54a1131b3930d7ece5127f552d5b5167": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "1326fe16d89df86c472a5564ca828750": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "21a4999a5ed855b4f660f378aeba3e83": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "8bef30fd2eeedb3d8f5f4a82e1696be8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "5239ca89525f7a5afe3810184143500d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "27dc3f2108cc7b088c4068bd64ce3fd9": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "06601df9beb5471347a2a34a9df9d11a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "93d32dcb6bbe6eefa2c25acb4050300d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "bb5a4babf56dbe864f5940361e602f30": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "a0cce0bcd41c71f89b8ae60b60bf94aa": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "e1ed9e771881cf3ff0e7288a1a7ed3d5": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0963e19a53018243980475bee470b864": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "6b74594b3a75cced4866210f2b1989e1": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

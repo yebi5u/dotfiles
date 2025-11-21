@@ -1,0 +1,12 @@
+2025-11-14 17:41:28.367 [info] Extension host with pid 1618662 started
+2025-11-14 17:41:28.457 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-14 17:41:28.473 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2025-11-14 17:41:28.646 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-11-14 17:41:28.658 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-14 17:41:28.689 [info] Eager extensions activated
+2025-11-14 17:41:28.689 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 17:41:28.690 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 17:41:37.802 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-11-14 17:41:37.836 [info] ExtensionService#_doActivateExtension dlasagno.wal-theme, startup: false, activationEvent: '*'
+2025-11-14 17:42:05.879 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-14 17:42:05.884 [info] Extension host with pid 1618662 exiting with code 0

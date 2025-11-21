@@ -1,0 +1,5 @@
+2025-11-21 11:33:48.541 [error] Error: ENOENT: no such file or directory, access '/run/user/1005/wayland-0'
+    at async Object.access (node:internal/original-fs/promises:608:10)
+    at async _7 (file:///opt/vscodium-bin/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:116:9410)
+    at async Promise.all (index 1)
+    at async nE.reportClientOSInfo (file:///opt/vscodium-bin/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:116:84618)

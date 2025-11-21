@@ -1,0 +1,81 @@
+@import ".cache/wal/colors-waybar.css";
+
+*{
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+window {
+  font-size: 14px;
+  font-family: "Maple Mono";
+  background-color: @background;
+  border-radius: 1px;
+  opacity: 1;
+
+}
+
+#inner-box {
+  padding-top 12px;
+  background-color: @background;
+  opacity: 1;
+}
+
+#entry {
+  border-style: none;;
+  padding: 6px;
+  margin-bottom: 8px;
+  margin-left: 12px;
+  margin-right: 12;
+
+  border-radius: 12px;
+}
+
+#entry #text {
+  padding: 0px 0px 0px 10px;
+  font-weight: normal;
+  color: @color7;
+}
+
+#entry:selected {
+  background-color: @color4;
+  font-weight: bold;
+  outline: none;
+}
+
+#entry:selected #text {
+  padding: 0px 0px 0px 10px;
+  font-weight: normal;
+  color: @color0;
+}
+
+#input {
+  background: transparent;
+  color: @color7;
+  border-style: none;
+  border-bottom-style: solid;
+  border-width: 1px;
+
+  font-style: normal;
+
+  border-radius: 8;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+
+  padding: 12px;
+  margin: 8px;
+}
+
+#image {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+#scroll {
+  margin: 0px;
+}
+
+#img {
+  padding: 4px;
+  margin-right: 6px;
+}

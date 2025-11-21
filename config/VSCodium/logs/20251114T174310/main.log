@@ -1,0 +1,4 @@
+2025-11-14 17:43:10.362 [info] update#setState disabled
+2025-11-14 17:43:10.363 [info] update#ctor - updates are disabled as there is no update URL
+2025-11-14 18:10:29.015 [info] Extension host with pid 1619241 exited with code: 0, signal: unknown.
+2025-11-14 18:10:29.037 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 1619256]: crashed with code 15 and reason 'killed'

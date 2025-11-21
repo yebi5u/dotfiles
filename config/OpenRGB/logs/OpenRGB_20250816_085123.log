@@ -1,0 +1,94 @@
+    OpenRGB v0.9
+    Commit: b5f46e3f1de03595656c682fc2f068b66e735e63 from 2023-07-09 22:51:47 -0500
+    Launched: 20250816_085123
+====================================================================================================
+
+1001  |Info:    ------------------------------------------------------
+1001  |Info:    |               Start device detection               |
+1001  |Info:    ------------------------------------------------------
+1001  |Info:    Initializing HID interfaces: Success
+1006  |Info:    ------------------------------------------------------
+1006  |Info:    |             Detecting I2C interfaces               |
+1006  |Info:    ------------------------------------------------------
+1006  |Info:    Registering I2C interface: /dev/i2c-3 Device 10DE:2484 Subsystem: 1462:3908
+1006  |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+1006  |Info:    Registering I2C interface: /dev/i2c-10 Device 0000:0000 Subsystem: 0000:0000
+1006  |Info:    Registering I2C interface: /dev/i2c-1 Device 10DE:2484 Subsystem: 1462:3908
+1006  |Info:    Registering I2C interface: /dev/i2c-8 Device 1002:164E Subsystem: 1043:8877
+1006  |Info:    Registering I2C interface: /dev/i2c-6 Device 1022:790B Subsystem: 1043:8877
+1006  |Info:    Registering I2C interface: /dev/i2c-4 Device 10DE:2484 Subsystem: 1462:3908
+1006  |Info:    Registering I2C interface: /dev/i2c-2 Device 10DE:2484 Subsystem: 1462:3908
+1006  |Info:    Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+1006  |Info:    Registering I2C interface: /dev/i2c-9 Device 1002:164E Subsystem: 1043:8877
+1007  |Info:    Registering I2C interface: /dev/i2c-7 Device 1022:790B Subsystem: 1043:8877
+1007  |Info:    Registering I2C interface: /dev/i2c-5 Device 1022:790B Subsystem: 1043:8877
+1007  |Info:    ------------------------------------------------------
+1007  |Info:    |               Detecting I2C devices                |
+1007  |Info:    ------------------------------------------------------
+1441  |Info:    [Corsair Dominator Platinum] Registering RGB controller
+1463  |Info:    [Corsair Dominator Platinum] Registering RGB controller
+2062  |Info:    ------------------------------------------------------
+2062  |Info:    |               Detecting I2C PCI devices            |
+2062  |Info:    ------------------------------------------------------
+2062  |Info:    ------------------------------------------------------
+2062  |Info:    |               Detecting HID devices                |
+2062  |Info:    ------------------------------------------------------
+2137  |Info:    [ASUS PRIME B650-PLUS] Registering RGB controller
+2188  |Info:    [Logitech G915 Wireless RGB Mechanical Gaming Keyboard] Registering RGB controller
+2188  |Info:    ------------------------------------------------------
+2188  |Info:    |            Detecting libusb HID devices            |
+2188  |Info:    ------------------------------------------------------
+2272  |Info:    ------------------------------------------------------
+2272  |Info:    |              Detecting other devices               |
+2272  |Info:    ------------------------------------------------------
+2278  |Info:    ------------------------------------------------------
+2278  |Info:    |                Detection completed                 |
+2278  |Info:    ------------------------------------------------------
+46867 |Info:    Found file: default.orp attempting to validate header
+46867 |Info:    Valid v4 profile found for default
+51431 |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x19
+51431 |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x1B
+51431 |Info:    Profile loading: Succeeded for ASUS PRIME B650-PLUS @ HID: /dev/hidraw4
+51431 |Info:    Profile loading: Succeeded for Logitech G915 Wireless RGB Mechanical Gaming Keyboard @ 
+57535 |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x19
+57535 |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x1B
+57535 |Info:    Profile loading: Succeeded for ASUS PRIME B650-PLUS @ HID: /dev/hidraw4
+57535 |Info:    Profile loading: Succeeded for Logitech G915 Wireless RGB Mechanical Gaming Keyboard @ 
+62907 |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x19
+62907 |Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x1B
+62907 |Info:    Profile loading: Succeeded for ASUS PRIME B650-PLUS @ HID: /dev/hidraw4
+62907 |Info:    Profile loading: Succeeded for Logitech G915 Wireless RGB Mechanical Gaming Keyboard @ 
+258591|Info:    Found file: default.orp attempting to validate header
+258591|Info:    Valid v4 profile found for default
+261437|Info:    Found file: default.orp attempting to validate header
+261437|Info:    Valid v4 profile found for default
+1379373|Info:    Found file: default.orp attempting to validate header
+1379373|Info:    Valid v4 profile found for default
+1384366|Info:    Found file: maux.orp attempting to validate header
+1384366|Info:    Valid v4 profile found for maux
+1384366|Info:    Found file: default.orp attempting to validate header
+1384366|Info:    Valid v4 profile found for default
+1386261|Info:    Found file: maux.orp attempting to validate header
+1386261|Info:    Valid v4 profile found for maux
+1386261|Info:    Found file: default.orp attempting to validate header
+1386261|Info:    Valid v4 profile found for default
+1607066|Info:    Found file: maux.orp attempting to validate header
+1607066|Info:    Valid v4 profile found for maux
+1607066|Info:    Found file: default.orp attempting to validate header
+1607066|Info:    Valid v4 profile found for default
+1653291|Info:    Found file: maux.orp attempting to validate header
+1653291|Info:    Valid v4 profile found for maux
+1653291|Info:    Found file: default.orp attempting to validate header
+1653291|Info:    Valid v4 profile found for default
+1766843|Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x19
+1766843|Info:    Profile loading: Succeeded for Corsair Dominator Platinum @ I2C: /dev/i2c-5, address 0x1B
+1766843|Info:    Profile loading: Succeeded for ASUS PRIME B650-PLUS @ HID: /dev/hidraw4
+1766843|Info:    Profile loading: Succeeded for Logitech G915 Wireless RGB Mechanical Gaming Keyboard @ 
+2126827|Info:    Found file: maux.orp attempting to validate header
+2126827|Info:    Valid v4 profile found for maux
+2126827|Info:    Found file: default.orp attempting to validate header
+2126827|Info:    Valid v4 profile found for default
+2160663|Info:    Found file: maux.orp attempting to validate header
+2160663|Info:    Valid v4 profile found for maux
+2160663|Info:    Found file: default.orp attempting to validate header
+2160663|Info:    Valid v4 profile found for default

@@ -1,0 +1,22 @@
+#!/bin/bash
+
+display=$1
+wallpaper=$2
+
+#Update Pywal with the new wallpaper
+wal -q -i "$wallpaper"
+
+#Source the Pywal colors
+source "$HOME/.cache/wal/colors.sh"
+#(Optional) Reload Hyprland to apply config changes based on Pywal output
+hyprctl reload
+
+#(Optional) Update Waybar theme based on new colors
+#  - You might need to modify your Waybar CSS based on Pywal's output
+#  - Then reload Waybar:
+# pkill -SIGUSR2 waybar
+
+#(Optional) Reload Kitty theme (if using Kitty as terminal)
+#  - You might need to create a script to dynamically adjust Kitty's theme based on Pywal colors
+kitty @ set-colors --all ~/.cache/wal/colors-kitty.conf
+

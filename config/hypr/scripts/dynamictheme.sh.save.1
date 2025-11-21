@@ -1,0 +1,32 @@
+#!/bin/bash
+
+### Script that switches to a random wallpaper from a specified directory, and updates themeing###
+
+#find random image from wallpaper directory, and define it# 
+#change the value of "DIR" to your wallpaper folder#
+DIR='/HDD/Pictures/Wallpapers/'
+BG1=$(find "$DIR" -type f \( -iname "*.jpg" -o -iname "*.png" -o -iname "*.gif -iname "*.jpeg" -o" \) | shuf -n 1)
+BG2=$(find "$DIR" -type f \( -iname "*.jpg" -o -iname "*.png" -o -iname "*.gif -iname "*.jpeg" -o" \) | shuf -n 1)
+
+#Tells swww to apply the defined image#
+swww img -o DP-1 $BG1 --transition-duration 1.1 --transition-step 144 --transition-type bottom --transition-fps 144 --transition-pos 0,0 &&
+sleep 0.1
+swww img -o DP-2 $BG2 --transition-duration 1.1 --transition-step 144 --transition-type bottom --transition-fps 144 --transition-pos 0,0 &&
+
+#updates pywal with colors from DP2#
+wal -i $BG2 --saturate 0.7 -n &&
+pywalfox update
+sleep 0.1
+
+#reload hyprland to apply config changes#
+hyprctl reload
+
+#update waybar and cava theme based on new colors#
+#waybar does not seem to need this command, and removing it looks better#
+cp ~/.config/wal/templates/config.colors ~/.config/cava/config
+pkill -USR2 cava
+#pkill -SIGUSR2 waybar
+
+#set kitty colors#
+kitty @ set-colors --all ~/.cache/wal/colors-kitty.conf
+kitty @ set-colors --reload

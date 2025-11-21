@@ -1,0 +1,13 @@
+#!/bin/bash
+
+echo "ricer-man is here..."
+
+###open an instance of cava in kitty###
+     kitty --title "cava" cava &
+     
+###open an instance of cbonsai in kitty###
+     kitty --title "tree" cbonsai -S -i &
+###it's raining! (in kitty)###
+     kitty --title "rain" terminal-rain &
+###open portal into the matrix##
+     kitty --title "damatrix" unimatrix -a -s 92 -l skm

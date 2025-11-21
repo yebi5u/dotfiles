@@ -1,0 +1,24 @@
+#!/bin/bash
+
+### Script that switches to a random wallpaper from a specified directory, and updates themeing###
+
+#find random image from wallpaper directory, and define it# 
+#change the value of "DIR" to your wallpaper folder#
+DIR='/HDD/Pictures/Wallpapers/'
+BG1=$(find "$DIR" -type f \( -iname "*.jpg" -o -iname "*.png" -o -iname "*.gif -iname "*.jpeg" -o" \) | shuf -n 1)
+BG2=$(find "$DIR" -type f \( -iname "*.jpg" -o -iname "*.png" -o -iname "*.gif -iname "*.jpeg" -o" \) | shuf -n 1)
+
+#Tells swww to apply the defined image#
+swww img -o DP-1 $BG1 --transition-duration 0.8 --transition-step 180 --transition-type bottom --transition-fps 144 --transition-pos 0,0 &&
+sleep 0.1
+swww img -o DP-2 $BG2 --transition-duration 0.8 --transition-step 180 --transition-type bottom --transition-fps 144 --transition-pos 0,0 &&
+
+#updates pywal with colors from DP2#
+wal -i $BG2 --saturate 0.7 -n &&
+pywalfox update
+sleep 0.1
+
+#reload hyprland to apply config changes#
+hyprctl reload
+
+#update waybar and cava theme based on new
